@@ -1,0 +1,11 @@
+# R specific files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db

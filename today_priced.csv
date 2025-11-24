@@ -1,0 +1,8 @@
+date,home,away,p_home,p_away,home_line,away_line,mu_home,mu_away,mu_total,home_goalie,home_goalie_shift,away_goalie,away_goalie_shift,total,p_over,p_under,fair_over_us,fair_under_us,home_market_us,away_market_us,home_implied,away_implied,ev_home,ev_away,bet_reco_side,over_market_us,under_market_us,over_implied,under_implied,ev_over,ev_under,bet_reco_total
+2025-11-24,NJD,DET,0.576,0.424,-136,+136,3.22,2.92,6.14,Jacob Markstrom,-0.063,Cam Talbot,0.023,6,0.417,0.422,+140,+137,-141,119,0.585,0.457,-0.016,-0.071,NA,-105,-115,0.512,0.535,-0.186,-0.21,NA
+2025-11-24,TBL,PHI,0.647,0.353,-183,+183,3.29,2.66,5.95,Andrei Vasilevskiy,0.044,Dan Vladar,0.05,5.5,0.546,0.454,-120,+120,-174,147,0.635,0.405,0.019,-0.128,NA,-115,-105,0.535,0.512,0.02,-0.113,NA
+2025-11-24,NYR,STL,0.601,0.399,-151,+151,3.26,2.73,5.99,Igor Shesterkin,0.06,Jordan Binnington,-0.116,5.5,0.552,0.448,-123,+123,-141,119,0.585,0.457,0.028,-0.127,NA,-105,-115,0.512,0.535,0.078,-0.162,OVER 5.5 (edge 4.0%)
+2025-11-24,WSH,CBJ,0.634,0.366,-173,+173,3.47,2.79,6.26,Logan Thompson,0.117,Jet Greaves,0.075,6.5,0.435,0.565,+130,-130,-168,142,0.627,0.413,0.011,-0.114,NA,100,-120,0.5,0.545,-0.13,0.036,NA
+2025-11-24,NSH,FLA,0.459,0.541,+118,-118,3.05,2.97,6.02,Juuse Saros,-0.032,Daniil Tarasov,0.005,5.5,0.556,0.444,-125,+125,129,-152,0.437,0.603,0.051,-0.103,NA,-125,105,0.556,0.488,0.002,-0.091,NA
+2025-11-24,UTA,VGK,0.458,0.542,+118,-118,2.94,3.03,5.97,Karel Vejmelka,-0.031,Akira Schmid,0.012,6,0.39,0.45,+157,+122,-105,-115,0.512,0.535,-0.105,0.012,NA,-110,-110,0.524,0.524,-0.256,-0.142,NA
+2025-11-24,LAK,OTT,0.598,0.402,-149,+149,3.17,2.55,5.72,Darcy Kuemper,0.087,Linus Ullmark,-0.094,5.5,0.509,0.491,-104,+104,-146,124,0.593,0.446,0.007,-0.099,NA,-105,-115,0.512,0.535,-0.007,-0.082,NA

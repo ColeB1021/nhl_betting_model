@@ -1,0 +1,5 @@
+date,home,away,p_home,p_away,home_line,away_line,mu_home,mu_away,mu_total,home_goalie,home_goalie_shift,away_goalie,away_goalie_shift,total,p_over,p_under,fair_over_us,fair_under_us,home_market_us,away_market_us,home_implied,away_implied,ev_home,ev_away,bet_reco_side,over_market_us,under_market_us,over_implied,under_implied,ev_over,ev_under,bet_reco_total
+2025-11-21,BUF,CHI,0.615,0.385,-160,+160,3.22,2.83,6.05,Alex Lyon,0.007,Arvid Soderblom,0.043,6,0.403,0.437,+148,+129,-180,160,0.643,0.385,-0.044,0.002,NA,-125,105,0.556,0.488,-0.275,-0.105,NA
+2025-11-21,PIT,MIN,0.641,0.359,-179,+179,3.38,2.63,6.01,Arturs Silovs,0.07,Filip Gustavsson,0,6,0.396,0.444,+153,+125,-110,-110,0.524,0.524,0.224,-0.315,HOME PIT (edge 11.7%),-105,-115,0.512,0.535,-0.228,-0.17,NA
+2025-11-21,WPG,CAR,0.472,0.528,+112,-112,3.12,2.9,6.02,Connor Hellebuyck,0.107,Frederik Andersen,-0.017,6,0.397,0.442,+152,+126,103,-123,0.493,0.552,-0.041,-0.044,NA,-110,-110,0.524,0.524,-0.242,-0.155,NA
+2025-11-21,LAK,BOS,0.611,0.389,-157,+157,3.09,2.67,5.76,Darcy Kuemper,0.087,Jeremy Swayman,0.083,5.5,0.516,0.484,-107,+107,-180,160,0.643,0.385,-0.049,0.011,NA,-115,-105,0.535,0.512,-0.036,-0.055,NA

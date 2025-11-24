@@ -1,0 +1,16 @@
+update_checklist <- function() {
+  cat("=== NHL Model Update Checklist ===\n\n")
+  cat("1) Re-download & overwrite the following files:\n")
+  cat("   - nst_games_2023_25.csv\n")
+  cat("   - nst_games_2025_26.csv\n")
+  cat("   - 2025_2026_team_situations.csv\n")
+  cat("   - teams (2).csv   [only when you want to refresh prior season]\n")
+  cat("   - goalies_season_to_date.csv\n")
+  cat("   - today_schedule.csv\n\n")
+  cat("2) In R, run:\n")
+  cat("   source('ingest_nst_games.R')          # rebuild hist_nhl_games.csv\n")
+  cat("   source('build_goalie_adjustments.R')  # rebuild goalie_adj.rds\n")
+  cat("   source('build_special_teams.R')       # if you have this & want to refresh ST\n")
+  cat("   source('00_run_today.R')              # rebuild ratings/calibration as needed & price today\n\n")
+  cat("===================================\n")
+}

@@ -1,0 +1,5 @@
+date,home,away,p_home,home_line,away_line,mu_home,mu_away,mu_total,total,p_over,p_under,fair_over_us,fair_under_us,home_us,away_us,over_us,under_us,edge_home,edge_away,kelly_home,kelly_away,edge_over,edge_under,kelly_over,kelly_under,rec_home,rec_away,rec_over,rec_under
+2025-11-07,NYI,MIN,0.577,-136,136,3.76,2.9,6.66,6.5,0.499,0.501,100,-100,-135,115,-110,-110,0.0242,-0.0242,0.0054,0,-6e-4,6e-4,0,0,BET,NA,NA,NA
+2025-11-07,DET,NYR,0.611,-157,157,3.26,2.88,6.14,6,0.416,0.423,140,136,-110,-110,-105,-115,0.1108,-0.1108,0.1827,0,-0.0727,-0.0877,0,0,BET,NA,NA,NA
+2025-11-07,CGY,CHI,0.552,-123,123,2.87,2.78,5.65,6,0.338,0.503,196,-101,-145,125,-110,-110,-0.0191,0.0191,0,0.0065,-0.1622,0.0033,0,0,NA,NA,NA,NA
+2025-11-07,SJS,WPG,0.389,157,-157,2.8,3.22,6.02,6.5,0.396,0.604,153,-153,159,-189,100,-120,0.0181,-0.0181,0.0052,0,-0.0825,0.0825,0,0.1294,NA,NA,NA,BET

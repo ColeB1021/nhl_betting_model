@@ -1,0 +1,5 @@
+date,home,away,p_home,p_away,home_line,away_line,mu_home,mu_away,mu_total,home_goalie,home_goalie_shift,away_goalie,away_goalie_shift,total,p_over,p_under,fair_over_us,fair_under_us
+2011-10-25,NJD,NYI,0.55,0.45,-122,+122,3.04,3.02,6.06,Jacob Markstrom,-0.015,Ilya Sorokin,-0.029,6.5,0.403,0.597,+148,-148
+2011-10-25,NYR,NSH,0.554,0.446,-124,+124,3.08,2.97,6.05,Igor Shesterkin,-0.035,Juuse Saros,-0.038,5.5,0.563,0.437,-129,+129
+2011-10-25,EDM,CBJ,0.553,0.447,-123,+123,3.21,3.13,6.34,Stuart Skinner,-0.031,Jet Greaves,-0.02,6.5,0.448,0.552,+123,-123
+2011-10-25,VGK,FLA,0.558,0.442,-126,+126,3.33,2.95,6.28,Carl Lindbom,0,Sergei Bobrovsky,-0.032,5.5,0.598,0.402,-148,+148

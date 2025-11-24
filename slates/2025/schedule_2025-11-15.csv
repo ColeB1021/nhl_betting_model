@@ -1,0 +1,14 @@
+date,home,away,home_us,away_us,home_b2b,away_b2b,total,over_us,under_us,home_goalie,away_goalie,home_goalie_adj,away_goalie_adj,home_rest_days,away_rest_days
+2025-11-15,FLA,TBL,-135,115,0,0,6,100,-120,Sergei Bobrovsky,Andrei Vasilevskiy,NA,NA,NA,NA
+2025-11-15,MIN,ANA,-130,110,0,0,6.5,-115,-105,Filip Gustavsson,Lukas Dostal,NA,NA,NA,NA
+2025-11-15,CHI,TOR,100,-120,0,0,6,-125,105,Spencer Knight,Joseph Woll,NA,NA,NA,NA
+2025-11-15,WSH,NJD,-157,133,0,0,5.5,-120,100,Logan Thompson,Jacob Markstrom,NA,NA,NA,NA
+2025-11-15,OTT,LAK,-110,-110,0,0,5.5,-110,-110,Linus Ullmark,Anton Forsberg,NA,NA,NA,NA
+2025-11-15,CBJ,NYR,-105,-115,0,0,6,-115,-105,Jet Greaves,Igor Shesterkin,NA,NA,NA,NA
+2025-11-15,DET,BUF,-168,142,0,0,6.5,-105,-115,John Gibson,Colten Ellis,NA,NA,NA,NA
+2025-11-15,CAR,EDM,-115,-105,1,0,6.5,100,-120,Frederik Andersen,Stuart Skinner,NA,NA,NA,NA
+2025-11-15,MTL,BOS,-157,133,0,0,6,-115,-105,Sam Montembeault,Jeremy Swayman,NA,NA,NA,NA
+2025-11-15,DAL,PHI,-207,173,0,1,5.5,-110,-110,Jake Oettinger,Dan Vladar,NA,NA,NA,NA
+2025-11-15,STL,VGK,129,-152,1,0,6,-105,-115,Joel Hofer,Akira Schmid,NA,NA,NA,NA
+2025-11-15,CGY,WPG,115,-135,0,0,5.5,-120,100,Dustin Wolf,Connor Hellebuyck,NA,NA,NA,NA
+2025-11-15,SEA,SJS,-146,124,0,0,6,-105,-115,Matt Murray,Yaroslav Askarov,NA,NA,NA,NA

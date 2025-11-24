@@ -1,0 +1,5 @@
+date,home,away,p_home,p_away,home_line,away_line,mu_home,mu_away,mu_total,home_goalie,home_goalie_shift,away_goalie,away_goalie_shift,total,p_over,p_under,fair_over_us,fair_under_us,home_market_us,away_market_us,home_implied,away_implied,ev_home,ev_away,bet_reco_side,over_market_us,under_market_us,over_implied,under_implied,ev_over,ev_under,bet_reco_total
+2025-11-12,TBL,NYR,0.631,0.369,-171,+171,3.47,2.94,6.41,Andrei Vasilevskiy,-0.032,Igor Shesterkin,-0.035,6,0.459,0.382,+118,+162,-130,110,0.565,0.476,0.117,-0.226,HOME TBL (edge 6.6%),-110,-110,0.524,0.524,-0.123,-0.27,NA
+2025-11-12,PHI,EDM,0.499,0.501,+100,-100,2.93,2.8,5.73,Dan Vladar,-0.025,Stuart Skinner,-0.031,5.5,0.509,0.491,-104,+104,110,-130,0.476,0.565,0.049,-0.114,NA,-120,100,0.545,0.5,-0.067,-0.018,NA
+2025-11-12,UTA,BUF,0.615,0.385,-160,+160,3.67,3.04,6.71,Karel Vejmelka,-0.032,Colten Ellis,0,6.5,0.507,0.493,-103,+103,-201,169,0.668,0.372,-0.079,0.035,NA,-105,-115,0.512,0.535,-0.011,-0.077,NA
+2025-11-12,CHI,NJD,0.376,0.624,+166,-166,2.64,3.17,5.81,Spencer Knight,-0.032,Jacob Markstrom,-0.015,6,0.363,0.476,+175,+110,129,-152,0.437,0.603,-0.139,0.034,NA,-115,-105,0.535,0.512,-0.32,-0.07,NA
